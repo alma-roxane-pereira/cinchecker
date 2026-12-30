@@ -1,0 +1,25 @@
+# Local configuration and deployment state at any directory depth
+.env
+.env.*
+.npmrc
+.vercel/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Generated files, including accidental runs from the Git root
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+blob-report/
+.playwright/
+*.tsbuildinfo
+*.log
+*.tmp
+*.swp
+*.bak
+.DS_Store
+Thumbs.db
